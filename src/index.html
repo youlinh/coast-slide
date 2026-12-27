@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#241911">
+<title>海岸速降 · Coastline</title>
+<style>/*CSS*/</style>
+</head>
+<body data-mode="loading">
+<canvas id="world" aria-label="海岸速降 3D 长板游戏"></canvas>
+<div id="loading">正在铺设海岸公路…</div>
+<main>
+  <header>
+    <strong id="timer">0.0</strong>
+    <button id="pause" aria-label="暂停" title="暂停 (Esc)"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+    <button id="sound" aria-label="关闭声音" title="声音 (M)"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"/><path id="waves" d="M16 8q4 4 0 8 M19 5q7 7 0 14"/></svg></button>
+  </header>
+  <canvas id="course" width="400" height="430" aria-label="前方弯道和车辆"></canvas>
+  <div id="speed"><b>49</b> mph</div>
+  <strong id="score">0</strong>
+  <div id="event"></div>
+  <div id="hint"></div>
+  <section id="panel">
+    <h1 id="title">海岸速降</h1>
+    <div id="info"></div>
+    <button id="play"><svg viewBox="0 0 20 20"><path d="M5 3.8q0-2 1.8-1l10.4 6.1q1.9 1.1 0 2.2L6.8 17.2q-1.8 1-1.8-1Z"/></svg><span>开始滑行</span></button>
+    <div id="guide"></div>
+  </section>
+  <div id="pads">
+    <button data-action="left" aria-label="左转"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    <button data-action="right" aria-label="右转"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+    <button data-action="brake" aria-label="按住横滑">横滑</button>
+  </div>
+</main>
+<script>/*JS*/</script>
+</body>
+</html>
